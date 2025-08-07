@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:backgroundTint="@color/black"
+    android:background="@color/white"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/sign_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#EDB20B"
+        android:text="@string/signing_button"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textInputLayout_password_confirmation"
+        app:layout_constraintVertical_bias="0.092" />
+
+    <ImageView
+        android:id="@+id/app_log"
+        android:layout_width="214dp"
+        android:layout_height="162dp"
+        android:src="@drawable/bat_last_icon"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/google_log"
+        android:layout_width="65dp"
+        android:layout_height="65dp"
+        android:layout_marginTop="100sp"
+        android:src="@drawable/google"
+        app:layout_constraintEnd_toStartOf="@+id/linkedin_log"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/facebook_log"
+        app:layout_constraintTop_toBottomOf="@+id/sign_button" />
+
+    <ImageView
+        android:id="@+id/facebook_log"
+        android:layout_width="65dp"
+        android:layout_height="65dp"
+        android:src="@drawable/facebook"
+        app:layout_constraintBottom_toBottomOf="@+id/google_log"
+        app:layout_constraintEnd_toStartOf="@+id/google_log"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/google_log" />
+
+    <ImageView
+        android:id="@+id/linkedin_log"
+        android:layout_width="65dp"
+        android:layout_height="65dp"
+        android:src="@drawable/linkedin"
+        app:layout_constraintBottom_toBottomOf="@+id/google_log"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/google_log"
+        app:layout_constraintTop_toTopOf="@+id/google_log"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textInputLayout_user"
+        android:layout_width="337dp"
+        android:layout_height="59dp"
+        android:layout_marginStart="55dp"
+        android:layout_marginEnd="55dp"
+        android:hint="@string/user_name_view"
+        app:layout_constraintBottom_toTopOf="@+id/sign_button"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/app_log"
+        app:layout_constraintVertical_bias="0.225">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/user_edit_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:inputType="text"
+            android:drawableStart="@drawable/ic_user"
+            android:maxLength="20"
+            />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textInputLayout_password"
+        android:layout_width="337dp"
+        android:layout_height="59dp"
+        android:layout_marginTop="40dp"
+        android:hint="@string/pass"
+        app:layout_constraintEnd_toEndOf="@+id/textInputLayout_user"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/textInputLayout_user"
+        app:layout_constraintTop_toBottomOf="@+id/textInputLayout_user">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/password_edit_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:inputType="numberPassword"
+            android:drawableStart="@drawable/ic_lock"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/textInputLayout_password_confirmation"
+        android:layout_width="337dp"
+        android:layout_height="59dp"
+        android:layout_marginTop="44dp"
+        android:hint="@string/Confirmation_password"
+        app:layout_constraintEnd_toEndOf="@+id/textInputLayout_password"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/textInputLayout_password"
+        app:layout_constraintTop_toBottomOf="@+id/textInputLayout_password">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/passowrd_confirmation_edit_text"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:inputType="numberPassword"
+            android:drawableStart="@drawable/ic_lock"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:text="@string/text_view_create_page"
+        android:textColor="#EDB20B"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/textInputLayout_user"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.103"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/app_log"
+        app:layout_constraintVertical_bias="0.47" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:text="@string/text_view_other_signing"
+        android:textColor="#EDB20B"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/google_log"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.058"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/sign_button" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

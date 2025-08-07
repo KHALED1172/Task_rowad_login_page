@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">let\'s_try</string>
+    <string name="Confirmation_password">confirmation password</string>
+    <string name="pass">Password</string>
+    <string name="user_name_view">ur bat name</string>
+    <string name="signing_button">Sign Up brader</string>
+    <string name="text_view_create_page">Create your batman account</string>
+    <string name="text_view_other_signing">Or sign up with</string>
+</resources>
